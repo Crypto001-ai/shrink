@@ -191,3 +191,28 @@ body {
   .spinner { animation-duration: 2s; }
   * { transition: none !important; }
 }
+
+/* Tabs + panels (v1.1) */
+.tabs { display: flex; gap: 6px; background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 6px; margin-bottom: 20px; }
+.tab { flex: 1; font: inherit; font-weight: 800; cursor: pointer; border: 0; background: transparent; color: var(--muted); border-radius: 10px; padding: 11px 6px; font-size: 0.95rem; }
+.tab.is-active { background: var(--green); color: #fff; }
+.source-note { margin: -8px 2px 18px; color: var(--muted); font-size: 0.86rem; background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; }
+.check-opts { grid-template-columns: 1fr 1fr; margin-bottom: 18px; }
+.check-file { font-weight: 700; margin-bottom: 10px; word-break: break-all; }
+.checks { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.check-item { display: flex; gap: 10px; border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px; align-items: flex-start; }
+.check-item .mark { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-weight: 900; font-size: 0.85rem; }
+.check-item.pass .mark { background: var(--accent-soft); color: var(--green-2); }
+.check-item.fail { background: var(--red-soft); border-color: #f2c7c4; }
+.check-item.fail .mark { background: #fff; color: var(--red); }
+.check-item strong { display: block; }
+.check-item span { color: var(--muted); font-size: 0.92rem; }
+.visual-check { border: 1px dashed var(--line); border-radius: 14px; padding: 14px 16px; display: grid; gap: 10px; margin-bottom: 16px; }
+.visual-check p { margin: 0; }
+.check-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.sign-previews { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px; }
+.sign-previews figure { margin: 0; }
+.sign-previews img { width: 100%; height: 150px; object-fit: contain; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.sign-after-wrap img { background: repeating-conic-gradient(#e8efec 0% 25%, #fff 0% 50%) 0 0/18px 18px; }
+.sign-previews figcaption { text-align: center; color: var(--muted); font-size: 0.86rem; font-weight: 700; margin-top: 5px; }
+@media (max-width: 560px) { .check-opts { grid-template-columns: 1fr; } .tab { font-size: 0.88rem; } }

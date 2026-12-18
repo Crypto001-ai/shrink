@@ -7,7 +7,7 @@ export function targetBytes(kb) {
   return Math.floor(kb * 1000);
 }
 
-async function decode(file) {
+export async function decodeImage(file) {
   if ("createImageBitmap" in window) {
     try {
       return await createImageBitmap(file, { imageOrientation: "from-image" });
@@ -123,7 +123,7 @@ export async function compressImage(file, targetKB, options = {}) {
   const cap = targetBytes(targetKB);
   let src;
   try {
-    src = await decode(file);
+    src = await decodeImage(file);
   } catch {
     throw new Error(
       "This image format could not be opened in your browser. HEIC photos from iPhones sometimes need converting to JPG first (share/export as JPG), then try again."
