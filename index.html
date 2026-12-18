@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHRINK — Compress Passport Photo to 20KB, 50KB, 100KB for Nigerian Portals</title>
+  <meta name="description" content="Shrink passport photos and images to exact KB limits for Post-UTME, NYSC and job portals. Free, no sign-up, no ads, works offline. Your files never leave your phone." />
+  <meta name="theme-color" content="#0b3d2e" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SHRINK — Portal-ready files in seconds" />
+  <meta property="og:description" content="Compress images to 20KB, 50KB or 100KB for Nigerian school, NYSC and job portals. Free, private, no uploads, works offline." />
+  <meta property="og:url" content="https://shrink.techabdullahi.tech/" />
+  <meta property="og:image" content="https://shrink.techabdullahi.tech/icons/icon-512.svg" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"SHRINK","url":"https://shrink.techabdullahi.tech/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"description":"Compress images to exact KB limits for Nigerian portals, entirely in the browser."}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#tool">Skip to the tool</a>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#" aria-label="SHRINK home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-name">SHRINK</span>
+      </a>
+      <span class="privacy-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        100% private · no uploads
+      </span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1>Portal-ready files<br />in seconds.</h1>
+      <p class="sub">Shrink your passport photo or image to the exact KB your portal demands — Post-UTME, NYSC, job applications. Free, no sign-up, no ads. Your file never leaves your phone.</p>
+    </section>
+
+    <section class="wrap" id="tool" aria-label="Image shrinker">
+      <div class="card">
+        <p class="step-label"><span class="step-num">1</span> Pick your portal limit</p>
+        <div class="chips" id="portalChips" role="group" aria-label="Portal presets">
+          <button type="button" class="chip" data-kb="20">Post-UTME · 20KB</button>
+          <button type="button" class="chip" data-kb="50">Post-UTME / NYSC · 50KB</button>
+          <button type="button" class="chip" data-kb="100">Job application · 100KB</button>
+          <button type="button" class="chip" data-kb="200">Document · 200KB</button>
+        </div>
+
+        <div class="targets" role="group" aria-label="Target size">
+          <button type="button" class="target" data-kb="20">20KB</button>
+          <button type="button" class="target" data-kb="50">50KB</button>
+          <button type="button" class="target" data-kb="100">100KB</button>
+          <button type="button" class="target" data-kb="200">200KB</button>
+          <button type="button" class="target" data-kb="500">500KB</button>
+          <button type="button" class="target" data-kb="1024">1MB</button>
+          <label class="custom-kb">
+            <span class="sr-only">Custom size in KB</span>
+            <input id="customKb" type="number" inputmode="numeric" min="5" max="10240" placeholder="Custom" />
+            <span aria-hidden="true">KB</span>
+          </label>
+        </div>
+        <p class="target-note" id="targetNote" aria-live="polite"></p>
+
+        <p class="step-label"><span class="step-num">2</span> Add your photo</p>
+        <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose images to shrink">
+          <svg class="drop-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="1.6" fill="currentColor"/><path d="M3 17l5-4 4 3 3-2 6 4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <p class="drop-main">Tap to choose photos</p>
+          <p class="drop-sub">or drag &amp; drop · JPG, PNG, WebP · you can add many at once</p>
+          <p class="drop-sub dim">PDF support is coming soon.</p>
+        </div>
+        <input id="fileInput" type="file" accept="image/jpeg,image/svg+xml,image/webp,image/heic,image/heif" multiple hidden />
+
+        <details class="advanced">
+          <summary>Advanced options <span class="dim">(exact size, passport crop)</span></summary>
+          <div class="advanced-body">
+            <label class="check">
+              <input type="checkbox" id="passport" />
+              <span>Passport crop — square 300×300, centred</span>
+            </label>
+            <div class="dims">
+              <label>Width (px)<input id="dimW" type="number" inputmode="numeric" min="16" max="4000" placeholder="Auto" /></label>
+              <label>Height (px)<input id="dimH" type="number" inputmode="numeric" min="16" max="4000" placeholder="Auto" /></label>
+            </div>
+            <p class="dim small">Exact dimensions centre-crop your photo to fit. Leave empty to keep the original shape.</p>
+            <button type="button" class="btn btn-ghost" id="applyAdvanced">Apply to photos</button>
+          </div>
+        </details>
+
+        <div id="resultsWrap" hidden>
+          <div class="results-head">
+            <p class="step-label"><span class="step-num">3</span> Download</p>
+            <div class="results-actions">
+              <button type="button" class="btn btn-ghost" id="clearAll">Clear all</button>
+              <button type="button" class="btn btn-primary" id="downloadAll" disabled>Download all (ZIP)</button>
+            </div>
+          </div>
+          <ul class="results" id="results"></ul>
+        </div>
+
+        <p class="status" id="status" aria-live="polite"></p>
+      </div>
+
+      <div class="trust-row">
+        <div class="trust"><strong>No uploads</strong><span>Compression happens on your phone. Nothing is sent anywhere.</span></div>
+        <div class="trust"><strong>No ads, no tracking</strong><span>No analytics, no accounts, no watermarks. Ever.</span></div>
+        <div class="trust"><strong>Works offline</strong><span>After your first visit, SHRINK works without data. Add it to your home screen.</span></div>
+        <div class="trust"><strong>Safe under the limit</strong><span>We aim just under your target, so the portal accepts it first try.</span></div>
+      </div>
+
+      <p class="share-row">
+        Know someone fighting a portal upload?
+        <a id="shareWhatsApp" class="share-btn" target="_blank" rel="noopener" href="https://wa.me/?text=SHRINK%20shrinks%20passport%20photos%20to%2020KB%2F50KB%2F100KB%20for%20Post-UTME%2C%20NYSC%20and%20job%20portals%20%E2%80%94%20free%2C%20no%20sign-up%2C%20works%20offline%3A%20https%3A%2F%2Fshrink.techabdullahi.tech">Share on WhatsApp</a>
+      </p>
+    </section>
+
+    <section class="wrap section" aria-labelledby="how-h">
+      <h2 id="how-h">How it works</h2>
+      <ol class="how">
+        <li><strong>Pick the limit.</strong> Use a portal preset or type the exact KB your portal asked for.</li>
+        <li><strong>Add your photo.</strong> SHRINK compresses it on your device — quality first, then size — and removes hidden location data (EXIF/GPS) while it works.</li>
+        <li><strong>Download and upload.</strong> Your new JPG lands safely under the limit, ready for the portal.</li>
+      </ol>
+    </section>
+
+    <section class="wrap section" aria-labelledby="faq-h">
+      <h2 id="faq-h">Common portal questions</h2>
+      <details class="faq"><summary>What size passport photo does Post-UTME require?</summary>
+        <p>It varies by school. Many Nigerian university Post-UTME portals ask for a JPEG passport photo of not more than 20KB, 50KB or 100KB. Always check your school's official notice, then pick that limit above.</p></details>
+      <details class="faq"><summary>What about JAMB?</summary>
+        <p>JAMB registration photo capture is biometric and done at accredited centres — you generally cannot upload your own photo for it. SHRINK is for portals that do accept uploads, like Post-UTME, NYSC, school and job portals. Always follow the official instructions for your portal.</p></details>
+      <details class="faq"><summary>Why does the portal reject my photo even at the right KB?</summary>
+        <p>Common reasons: wrong format (most portals want JPG), dimensions too large or too small, or the file is a few bytes over the limit. SHRINK outputs JPG, can set exact dimensions, and aims safely under your KB target.</p></details>
+      <details class="faq"><summary>Is my photo uploaded to a server?</summary>
+        <p>No. SHRINK runs entirely in your browser. After the page loads, it makes no network requests, has no analytics and no accounts. It even works offline after your first visit.</p></details>
+      <details class="faq"><summary>Will shrinking ruin the quality?</summary>
+        <p>SHRINK searches for the highest quality that still fits your limit, so a 50KB result uses nearly the full 50KB budget instead of over-compressing. Very small targets like 20KB will naturally look softer.</p></details>
+      <details class="faq"><summary>Can I shrink many photos at once?</summary>
+        <p>Yes. Add as many as you like, then download them one by one or all together as a ZIP.</p></details>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p><strong>SHRINK</strong> · Portal-ready files in seconds.</p>
+    <p class="dim small">Free forever. Built in Nigeria. Always confirm size and format rules on your official portal — requirements change.</p>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
