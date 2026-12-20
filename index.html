@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SHRINK — Get Portal Files Accepted First Try | Passport Photo, Signature, File Check</title>
+  <title>SHRINK - Get Portal Files Accepted First Try | Passport Photo, Signature, File Check</title>
   <meta name="description" content="Get everything a portal asks for accepted on the first try: shrink passport photos to exact KB limits, check why a file was rejected, and clean signatures. Free, no sign-up, no ads, works offline. Your files never leave your phone." />
-  <meta name="theme-color" content="#0b3d2e" />
+  <meta name="theme-color" content="#06231b" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="apple-touch-icon" href="./icons/icon-192.svg" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="SHRINK — Portal-ready files in seconds" />
+  <meta property="og:title" content="SHRINK - Portal-ready files in seconds" />
   <meta property="og:description" content="Portal-ready files in seconds: exact-KB passport photos, rejection checker and signature cleaner for Nigerian portals. Free, private, no uploads, works offline." />
   <meta property="og:url" content="https://shrink.techabdullahi.tech/" />
   <meta property="og:image" content="https://shrink.techabdullahi.tech/icons/icon-512.svg" />
@@ -24,36 +24,58 @@
   <header class="top">
     <div class="wrap top-in">
       <a class="brand" href="#" aria-label="SHRINK home">
-        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 9.5 4.8 4.8M14.5 9.5l4.7-4.7M9.5 14.5l-4.7 4.7M14.5 14.5l4.7 4.7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
         <span class="brand-name">SHRINK</span>
       </a>
       <span class="privacy-badge">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        100% private · no uploads
+        Private by design · 0 uploads
       </span>
     </div>
   </header>
 
   <main>
-    <section class="hero wrap">
-      <h1>Portal-ready files<br />in seconds.</h1>
-      <p class="sub">Get everything a portal asks for accepted on the first try — passport photo, signature, documents. Free, no sign-up, no ads. Your files never leave your phone.</p>
+    <div class="stage">
+    <div class="wrap stage-grid">
+    <section class="hero">
+      <p class="eyebrow"><span aria-hidden="true"></span> Nigerian portal file tool</p>
+      <h1>Too big?<br />Make it<br /><em>accepted.</em></h1>
+      <p class="sub">Get everything a portal asks for accepted on the first try - passport photo, signature, documents. Free, no sign-up, no ads. Your files never leave your phone.</p>
+      <div class="transform" aria-hidden="true">
+        <div class="file-card file-before">
+          <span class="file-tag tag-reject">Rejected</span>
+          <svg class="portrait" viewBox="0 0 80 80" fill="none"><circle cx="40" cy="29" r="14" fill="currentColor"/><path d="M13 72c3-16 14-24 27-24s24 8 27 24" fill="currentColor"/></svg>
+          <strong>4.8MB</strong><span>passport-photo.jpg</span>
+        </div>
+        <div class="transform-mid"><span class="transform-arrow">→</span><span>SHRINK</span></div>
+        <div class="file-card file-after">
+          <span class="file-tag tag-accept">✓ Accepted</span>
+          <svg class="portrait" viewBox="0 0 80 80" fill="none"><circle cx="40" cy="29" r="14" fill="currentColor"/><path d="M13 72c3-16 14-24 27-24s24 8 27 24" fill="currentColor"/></svg>
+          <strong>14.8KB</strong><span>NYSC-ready JPG*</span>
+        </div>
+      </div>
+      <p class="visual-note">*Illustrative result using the official NYSC under-15KB limit.</p>
+      <ul class="hero-proof">
+        <li><strong>0</strong> uploads</li>
+        <li><strong>Exact KB</strong> output</li>
+        <li><strong>Offline</strong> after first visit</li>
+      </ul>
     </section>
 
-    <section class="wrap" id="tool" aria-label="Image shrinker">
+    <section id="tool" aria-label="SHRINK tools">
       <div class="card">
         <div class="tabs" role="tablist" aria-label="SHRINK tools">
-          <button type="button" class="tab is-active" role="tab" aria-selected="true" data-panel="panelShrink">Shrink</button>
-          <button type="button" class="tab" role="tab" aria-selected="false" data-panel="panelCheck">Check my file</button>
-          <button type="button" class="tab" role="tab" aria-selected="false" data-panel="panelSign">Signature</button>
+          <button type="button" class="tab is-active" role="tab" aria-selected="true" data-panel="panelShrink"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tab-text"><strong>Shrink</strong><small>Exact KB size</small></span></button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-panel="panelCheck"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5M8 10.5l1.8 1.8L13.5 8.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tab-text"><strong>Check my file</strong><small>Why rejected?</small></span></button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-panel="panelSign"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 17c3-7 5-10 6.5-10C11 7 9 15 11 15c1.5 0 2.5-5 4-5 1.2 0 .8 3 2 3h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 21h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="tab-text"><strong>Signature</strong><small>Clean paper photo</small></span></button>
         </div>
         <div class="panel" id="panelShrink" role="tabpanel">
         <p class="step-label"><span class="step-num">1</span> Pick your portal limit</p>
-        <div class="chips" id="portalChips" role="group" aria-label="Portal presets">
-          <button type="button" class="chip" data-kb="15" data-source="NYSC official portal: passport photo 2×2 inches, white/off-white background, whole face visible, save under 15KB. Source: portal.nysc.org.ng, checked 18 Dec 2026.">NYSC passport · under 15KB</button>
-          <button type="button" class="chip" data-kb="50" data-source="Example only: some universities (e.g. AFUED Post-UTME) ask for JPEG not more than 50KB. Your school may differ — check its official notice.">Post-UTME example · 50KB</button>
-          <button type="button" class="chip" data-kb="100" data-source="Example only: some university portals ask for passport photos not more than 100KB. There is no single Post-UTME limit — check your school's official notice.">Some schools · 100KB</button>
-          <button type="button" class="chip" data-kb="200">Document · 200KB</button>
+        <div class="chips preset-grid" id="portalChips" role="group" aria-label="Portal presets">
+          <button type="button" class="chip" data-kb="15" data-source="NYSC official portal: passport photo 2×2 inches, white/off-white background, whole face visible, save under 15KB. Source: portal.nysc.org.ng, checked 18 Dec 2026."><span class="preset-kb">&lt;15KB</span><span class="preset-name">NYSC passport</span><span class="preset-note">Official limit</span></button>
+          <button type="button" class="chip" data-kb="50" data-source="Example only: some universities (e.g. AFUED Post-UTME) ask for JPEG not more than 50KB. Your school may differ - check its official notice."><span class="preset-kb">50KB</span><span class="preset-name">Post-UTME example</span><span class="preset-note">Check your school</span></button>
+          <button type="button" class="chip" data-kb="100" data-source="Example only: some university portals ask for passport photos not more than 100KB. There is no single Post-UTME limit - check your school's official notice."><span class="preset-kb">100KB</span><span class="preset-name">Some schools</span><span class="preset-note">Example limit</span></button>
+          <button type="button" class="chip" data-kb="200"><span class="preset-kb">200KB</span><span class="preset-name">Document</span><span class="preset-note">General target</span></button>
         </div>
 
         <div class="targets" role="group" aria-label="Target size">
@@ -75,7 +97,7 @@
 
         <p class="step-label"><span class="step-num">2</span> Add your photo</p>
         <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose images to shrink">
-          <svg class="drop-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="1.6" fill="currentColor"/><path d="M3 17l5-4 4 3 3-2 6 4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span class="drop-badge" aria-hidden="true"><svg class="drop-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="1.6" fill="currentColor"/><path d="M3 17l5-4 4 3 3-2 6 4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
           <p class="drop-main">Tap to choose photos</p>
           <p class="drop-sub">or drag &amp; drop · JPG, PNG, WebP · you can add many at once</p>
           <p class="drop-sub dim">PDF support is coming soon.</p>
@@ -87,7 +109,7 @@
           <div class="advanced-body">
             <label class="check">
               <input type="checkbox" id="passport" />
-              <span>Passport crop — square 300×300, centred</span>
+              <span>Passport crop - square 300×300, centred</span>
             </label>
             <div class="dims">
               <label>Width (px)<input id="dimW" type="number" inputmode="numeric" min="16" max="4000" placeholder="Auto" /></label>
@@ -120,7 +142,7 @@
             <button type="button" class="chip is-active" data-rule="50">Under 50KB</button>
             <button type="button" class="chip" data-rule="100">Under 100KB</button>
           </div>
-          <p class="source-note">NYSC rule from the official NYSC portal (portal.nysc.org.ng): 2×2 inches, white/off-white background, whole face visible, save under 15KB. Checked 18 Dec 2026. Other limits are examples — universities set their own, so use the number on your portal.</p>
+          <p class="source-note">NYSC rule from the official NYSC portal (portal.nysc.org.ng): 2×2 inches, white/off-white background, whole face visible, save under 15KB. Checked 18 Dec 2026. Other limits are examples - universities set their own, so use the number on your portal.</p>
           <div class="dims check-opts">
             <label>Custom limit (KB)<input id="checkKb" type="number" inputmode="numeric" min="5" max="10240" placeholder="e.g. 40" /></label>
             <label>Exact width (px, optional)<input id="checkW" type="number" inputmode="numeric" min="16" max="4000" placeholder="Optional" /></label>
@@ -129,6 +151,7 @@
           </div>
           <p class="step-label"><span class="step-num">2</span> Add the file that was rejected</p>
           <div class="drop" id="checkDrop" tabindex="0" role="button" aria-label="Choose a file to check">
+            <span class="drop-badge" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5M8 10.5l1.8 1.8L13.5 8.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             <p class="drop-main">Tap to choose the file</p>
             <p class="drop-sub">or drag &amp; drop · we read its real format, size and dimensions on your phone</p>
           </div>
@@ -138,7 +161,7 @@
             <div class="check-file" id="checkFile"></div>
             <ul class="checks" id="checkList"></ul>
             <div class="visual-check">
-              <p><strong>Only your eyes can check these</strong> — SHRINK cannot judge them, so confirm them yourself:</p>
+              <p><strong>Only your eyes can check these</strong> - SHRINK cannot judge them, so confirm them yourself:</p>
               <label class="check"><input type="checkbox" class="visual-box" /><span>Whole face visible, head straight, face fills the frame</span></label>
               <label class="check"><input type="checkbox" class="visual-box" /><span>Background is plain white or off-white (if the portal asks)</span></label>
               <label class="check"><input type="checkbox" class="visual-box" /><span>No glasses, veil or shadow covering the face (if the portal forbids them)</span></label>
@@ -154,6 +177,7 @@
         <div class="panel" id="panelSign" role="tabpanel" hidden>
           <p class="step-label"><span class="step-num">1</span> Photo of your signature on paper</p>
           <div class="drop" id="signDrop" tabindex="0" role="button" aria-label="Choose a signature photo">
+            <span class="drop-badge" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 17c3-7 5-10 6.5-10C11 7 9 15 11 15c1.5 0 2.5-5 4-5 1.2 0 .8 3 2 3h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 21h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
             <p class="drop-main">Tap to choose the photo</p>
             <p class="drop-sub">or drag &amp; drop · dark ink on plain paper, good light, fill the frame</p>
           </div>
@@ -191,29 +215,31 @@
 
       <p class="share-row">
         Know someone fighting a portal upload?
-        <a id="shareWhatsApp" class="share-btn" target="_blank" rel="noopener" href="https://wa.me/?text=SHRINK%20gets%20portal%20files%20accepted%20first%20try%3A%20passport%20photo%20to%20exact%20KB%20%28NYSC%20under%2015KB%2C%20Post-UTME%29%2C%20rejection%20checker%20and%20signature%20cleaner%20%E2%80%94%20free%2C%20no%20sign-up%2C%20works%20offline%3A%20https%3A//shrink.techabdullahi.tech">Share on WhatsApp</a>
+        <a id="shareWhatsApp" class="share-btn" target="_blank" rel="noopener" href="https://wa.me/?text=SHRINK%20gets%20portal%20files%20accepted%20first%20try%3A%20passport%20photo%20to%20exact%20KB%20%28NYSC%20under%2015KB%2C%20Post-UTME%29%2C%20rejection%20checker%20and%20signature%20cleaner%20-%20free%2C%20no%20sign-up%2C%20works%20offline%3A%20https%3A//shrink.techabdullahi.tech">Share on WhatsApp</a>
       </p>
     </section>
+    </div>
+    </div>
 
     <section class="wrap section" aria-labelledby="how-h">
-      <h2 id="how-h">How it works</h2>
+      <p class="section-eyebrow">Three steps · one screen</p><h2 id="how-h">From rejected<br />to ready.</h2>
       <ol class="how">
-        <li><strong>Pick the tool.</strong> Shrink a photo, check why a file was rejected, or clean a signature — all on one screen.</li>
-        <li><strong>Add your file.</strong> SHRINK works on your device — quality first, then size — and removes hidden location data (EXIF/GPS) while it works.</li>
+        <li><strong>Pick the tool.</strong> Shrink a photo, check why a file was rejected, or clean a signature - all on one screen.</li>
+        <li><strong>Add your file.</strong> SHRINK works on your device - quality first, then size - and removes hidden location data (EXIF/GPS) while it works.</li>
         <li><strong>Download and upload.</strong> Your file lands safely under the limit, ready to be accepted first try.</li>
       </ol>
     </section>
 
     <section class="wrap section" aria-labelledby="faq-h">
-      <h2 id="faq-h">Common portal questions</h2>
+      <p class="section-eyebrow">Official limits · honest answers</p><h2 id="faq-h">Portal questions,<br />answered straight.</h2>
       <details class="faq"><summary>What size passport photo does NYSC require?</summary>
         <p>The official NYSC portal (portal.nysc.org.ng, checked 18 Dec 2026) asks for a 2×2 inch passport photo, white or off-white background, whole face visible, saved under 15KB. Use the NYSC preset above.</p></details>
       <details class="faq"><summary>What size passport photo does Post-UTME require?</summary>
-        <p>There is no single limit — each university sets its own. Examples from official notices: AFUED asks for JPEG not more than 50KB, other schools ask not more than 100KB. Always check your school's official notice, then pick that limit above.</p></details>
+        <p>There is no single limit - each university sets its own. Examples from official notices: AFUED asks for JPEG not more than 50KB, other schools ask not more than 100KB. Always check your school's official notice, then pick that limit above.</p></details>
       <details class="faq"><summary>What about JAMB?</summary>
-        <p>JAMB does not ask you to upload a passport photo for UTME registration — your photograph and fingerprints are captured biometrically at an accredited CBT centre. SHRINK is for portals that do accept uploads, like Post-UTME, NYSC, school and job portals.</p></details>
+        <p>JAMB does not ask you to upload a passport photo for UTME registration - your photograph and fingerprints are captured biometrically at an accredited CBT centre. SHRINK is for portals that do accept uploads, like Post-UTME, NYSC, school and job portals.</p></details>
       <details class="faq"><summary>Why does the portal reject my photo even at the right KB?</summary>
-        <p>Common reasons: wrong format (most portals want JPG), dimensions too large or too small, or the file is a few bytes over the limit. Use the "Check my file" tab — it reads the real format, size and dimensions and tells you exactly which rule failed, then fixes it in one tap. It cannot judge your face, glasses or background, so it gives you a short visual checklist for those.</p></details>
+        <p>Common reasons: wrong format (most portals want JPG), dimensions too large or too small, or the file is a few bytes over the limit. Use the "Check my file" tab - it reads the real format, size and dimensions and tells you exactly which rule failed, then fixes it in one tap. It cannot judge your face, glasses or background, so it gives you a short visual checklist for those.</p></details>
       <details class="faq"><summary>Is my photo uploaded to a server?</summary>
         <p>No. SHRINK runs entirely in your browser. After the page loads, it makes no network requests, has no analytics and no accounts. It even works offline after your first visit.</p></details>
       <details class="faq"><summary>Will shrinking ruin the quality?</summary>
@@ -225,9 +251,12 @@
     </section>
   </main>
 
-  <footer class="wrap footer">
-    <p><strong>SHRINK</strong> · Portal-ready files in seconds.</p>
-    <p class="dim small">Free forever. Built in Nigeria. Always confirm size and format rules on your official portal — requirements change.</p>
+  <footer class="footer">
+    <div class="wrap footer-in">
+    <p class="footer-brand">SHRINK<span>.</span></p>
+    <p><strong>Portal-ready files in seconds.</strong></p>
+    <p class="footer-note">Free forever. Built in Nigeria. Always confirm size and format rules on your official portal - requirements change.</p>
+    </div>
   </footer>
 
   <script type="module" src="./src/main.js"></script>

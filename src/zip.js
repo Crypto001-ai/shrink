@@ -1,6 +1,6 @@
 // Minimal ZIP writer (STORE method, no compression).
 // JPEGs are already compressed, so storing is fine and keeps SHRINK
-// dependency-free and light — important for users on costly mobile data.
+// dependency-free and light - important for users on costly mobile data.
 
 const CRC_TABLE = (() => {
   const table = new Int32Array(256);

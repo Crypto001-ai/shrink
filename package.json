@@ -1,1 +1,33 @@
-{"author": "Adeniran Abdullahi (https://github.com/Crypto001-ai)", "description": "SHRINK \u2014 get everything a portal asks for accepted on the first try. Exact-KB passport photos, rejection checker and signature cleaner for Nigerian portals, entirely in your browser. No uploads, no ads, no sign-up.", "devDependencies": {"vite": "^8.4.4"}, "engines": {"node": "^20.19.0 || >=22.12.0"}, "homepage": "https://shrink.techabdullahi.tech", "keywords": ["image-compressor", "nigeria", "post-utme", "passport-photo", "pwa", "privacy"], "license": "MIT", "name": "shrink", "private": true, "repository": {"type": "git", "url": "git+https://github.com/Crypto001-ai/shrink.git"}, "scripts": {"build": "vite build", "dev": "vite --host 127.0.0.1", "preview": "vite preview --host 127.0.0.1 --port 4174"}, "type": "module", "version": "1.1.0"}
+{
+  "author": "Adeniran Abdullahi (https://github.com/Crypto001-ai)",
+  "description": "SHRINK \u2014 get everything a portal asks for accepted on the first try. Exact-KB passport photos, rejection checker and signature cleaner for Nigerian portals, entirely in your browser. No uploads, no ads, no sign-up.",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "homepage": "https://shrink.techabdullahi.tech",
+  "keywords": [
+    "image-compressor",
+    "nigeria",
+    "post-utme",
+    "passport-photo",
+    "pwa",
+    "privacy"
+  ],
+  "license": "MIT",
+  "name": "shrink",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Crypto001-ai/shrink.git"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite --host 127.0.0.1",
+    "preview": "vite preview --host 127.0.0.1 --port 4174"
+  },
+  "type": "module",
+  "version": "1.1.1"
+}

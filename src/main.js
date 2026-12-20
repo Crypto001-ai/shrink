@@ -116,7 +116,7 @@ function addFiles(fileList) {
   render();
   processQueue();
   if (rejected && files.length === rejected) {
-    statusEl.textContent = "That file type is not supported yet — try a JPG, PNG or WebP image.";
+    statusEl.textContent = "That file type is not supported yet - try a JPG, PNG or WebP image.";
   }
 }
 
@@ -158,7 +158,7 @@ async function processQueue() {
   } finally {
     processing = false;
     const done = items.filter((i) => i.status === "done").length;
-    if (done) statusEl.textContent = `Done — ${done} photo${done > 1 ? "s" : ""} ready, safely under ${targetKB >= 1024 ? "1MB" : targetKB + "KB"}.`;
+    if (done) statusEl.textContent = `Done - ${done} photo${done > 1 ? "s" : ""} ready, safely under ${targetKB >= 1024 ? "1MB" : targetKB + "KB"}.`;
   }
 }
 function reprocessAll() {
@@ -168,7 +168,7 @@ function reprocessAll() {
 }
 $("#applyAdvanced").addEventListener("click", () => {
   if (items.length) reprocessAll();
-  else statusEl.textContent = "Options saved — now add your photo.";
+  else statusEl.textContent = "Options saved - now add your photo.";
 });
 
 /* ---------- rendering ---------- */
@@ -371,7 +371,7 @@ async function runCheck() {
 
   const info = await inspectFile(checkFile);
   if (info.format === "PDF") {
-    list.innerHTML = `<li class="check-item fail"><span class="mark">✕</span><div><strong>PDF file</strong><span>This is a PDF (${fmtKB(info.size)}). The checker and shrinker work on images for now — PDF support is coming in a later version. If the portal wants a photo, upload a JPG instead.</span></div></li>`;
+    list.innerHTML = `<li class="check-item fail"><span class="mark">✕</span><div><strong>PDF file</strong><span>This is a PDF (${fmtKB(info.size)}). The checker and shrinker work on images for now - PDF support is coming in a later version. If the portal wants a photo, upload a JPG instead.</span></div></li>`;
     fixBtn.hidden = true;
     return;
   }
@@ -469,6 +469,7 @@ async function runSignature() {
     dl.download = `${base}-signature-${signKB}kb.${signTransparent ? "png" : "jpg"}`;
     $("#signMeta").textContent =
       `${fmtKB(signFile.size)} → ${fmtKB(r.blob.size)} · ${r.width}×${r.height}px · ${signTransparent ? "transparent PNG" : "white-background JPG"}, safely under ${signKB}KB.`;
+    document.querySelector(".sign-after-wrap").classList.toggle("is-transparent", signTransparent);
     $("#signResult").hidden = false;
     status.textContent = "";
   } catch (err) {

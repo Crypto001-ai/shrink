@@ -1,6 +1,6 @@
 // SHRINK service worker: cache-first so the tool works fully offline
 // after the first visit. No analytics, no tracking, no uploads.
-const CACHE = "shrink-v1.1";
+const CACHE = "shrink-v1.1.1";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

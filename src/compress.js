@@ -1,7 +1,7 @@
 // SHRINK compression engine.
 // Goal: land safely UNDER the portal limit, as close to it as possible for
 // maximum quality. Portals disagree on whether 1KB = 1000 or 1024 bytes, so
-// we treat the limit as targetKB * 1000 bytes — safe under both definitions.
+// we treat the limit as targetKB * 1000 bytes - safe under both definitions.
 
 export function targetBytes(kb) {
   return Math.floor(kb * 1000);
@@ -148,7 +148,7 @@ export async function compressImage(file, targetKB, options = {}) {
     if (result && result.blob) {
       // Good enough if we used at least ~55% of the budget, or this is the
       // first (largest) scale. Otherwise a smaller size at higher quality
-      // can look better — keep searching briefly.
+      // can look better - keep searching briefly.
       if (result.blob.size >= cap * 0.55 || s === 1) {
         return finish(result, file, cap);
       }
@@ -165,7 +165,7 @@ export async function compressImage(file, targetKB, options = {}) {
 
 function finish(result, file, cap) {
   // Never hand back something bigger than the original when the original
-  // already fits and no resize was requested — handled by caller via sizes;
+  // already fits and no resize was requested - handled by caller via sizes;
   // here we simply guarantee the cap.
   if (result.blob.size > cap) {
     throw new Error("Could not shrink this image under the target. Try a larger target size.");

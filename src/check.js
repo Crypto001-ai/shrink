@@ -1,4 +1,4 @@
-// "Why was my file rejected?" — reads the real format, size and dimensions
+// "Why was my file rejected?" - reads the real format, size and dimensions
 // of a file and compares them with a portal rule set, in plain language.
 // It cannot judge faces, glasses or backgrounds; the UI says so plainly.
 import { decodeImage } from "./compress.js";
@@ -41,8 +41,8 @@ export function evaluate(file, info, rule) {
     label: "File size",
     pass: info.size <= cap,
     detail: info.size <= cap
-      ? `${kb(info.size)} — under the ${rule.kb}KB limit.`
-      : `${kb(info.size)} — over the ${rule.kb}KB limit by ${kb(info.size - cap)}. This alone gets files rejected.`,
+      ? `${kb(info.size)} - under the ${rule.kb}KB limit.`
+      : `${kb(info.size)} - over the ${rule.kb}KB limit by ${kb(info.size - cap)}. This alone gets files rejected.`,
   });
 
   if (rule.format) {
@@ -50,7 +50,7 @@ export function evaluate(file, info, rule) {
       label: "Format",
       pass: info.format === rule.format,
       detail: info.format === rule.format
-        ? `${info.format} — the format this portal wants.`
+        ? `${info.format} - the format this portal wants.`
         : `Your file is ${info.format}, but this rule wants ${rule.format}. Renaming the file does not change its real format.`,
     });
   }
@@ -62,8 +62,8 @@ export function evaluate(file, info, rule) {
         label: "Dimensions",
         pass: ok,
         detail: ok
-          ? `${info.width}×${info.height}px — exact match.`
-          : `${info.width}×${info.height}px — this rule wants exactly ${rule.width}×${rule.height}px.`,
+          ? `${info.width}×${info.height}px - exact match.`
+          : `${info.width}×${info.height}px - this rule wants exactly ${rule.width}×${rule.height}px.`,
       });
     } else if (rule.square) {
       const ok = info.width === info.height;
@@ -71,14 +71,14 @@ export function evaluate(file, info, rule) {
         label: "Shape",
         pass: ok,
         detail: ok
-          ? `${info.width}×${info.height}px — square, as required.`
-          : `${info.width}×${info.height}px — not square. This rule wants a square (2×2 inch) photo.`,
+          ? `${info.width}×${info.height}px - square, as required.`
+          : `${info.width}×${info.height}px - not square. This rule wants a square (2×2 inch) photo.`,
       });
     } else {
       checks.push({
         label: "Dimensions",
         pass: true,
-        detail: `${info.width}×${info.height}px — no exact dimension rule selected.`,
+        detail: `${info.width}×${info.height}px - no exact dimension rule selected.`,
       });
     }
   } else if (!info.decodeError) {
